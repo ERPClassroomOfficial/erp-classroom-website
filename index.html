@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERP Classroom | Learn ERP Skills</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="erp-logo" viewBox="0 0 100 100">
+    <defs>
+      <linearGradient id="tileG" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#062A66"/>
+        <stop offset="1" stop-color="#0A4C8F"/>
+      </linearGradient>
+      <linearGradient id="midG" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#3BA0F2"/>
+        <stop offset="1" stop-color="#5DBBFB"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Dark tile -->
+    <rect x="1" y="1" width="98" height="98" rx="18" fill="url(#tileG)" stroke="#4F7DBB" stroke-width="2"/>
+
+    <!-- E: top bar (teal) -->
+    <rect x="25" y="23" width="43" height="11.5" rx="5" fill="#00E2C6"/>
+    <!-- E: white spine -->
+    <rect x="25" y="34" width="12" height="31" fill="#F4F8FF"/>
+    <!-- E: middle bar (blue) -->
+    <rect x="25" y="44" width="33" height="10.5" rx="5" fill="url(#midG)"/>
+    <!-- E: bottom bar (teal) -->
+    <rect x="25" y="64.5" width="43" height="11" rx="5" fill="#00E2C6"/>
+
+    <!-- Right side: line + dots + white diamond -->
+    <line x1="74" y1="34" x2="74" y2="65" stroke="#4F7DBB" stroke-width="1"/>
+    <circle cx="75" cy="28.5" r="4" fill="#7AA3DE"/>
+    <circle cx="75" cy="70" r="4" fill="#7AA3DE"/>
+    <rect x="63" y="46.5" width="7" height="7" rx="1.8" fill="#EAF6FF" transform="rotate(45 66.5 50)"/>
+  </symbol>
+</svg>
+    <div class="top-bar">
+           Hands-on Practice on Live ERP Systems
+          <a href="#contact">Enquire Now</a>
+    </div>
+    <!-- Navigation Bar -->
+    <header>
+       <div class="logo">
+    <svg width="48" height="48" aria-hidden="true"><use href="#erp-logo"/></svg>
+    <div>ERP <span>Classroom</span></div>
+</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+   
+<!--new Home Section -->
+<section id="home" class="hero">
+
+    <div class="hero-content">
+        <span class="hero-tag">Practical ERP Training with Live System Access</span>
+        <h1>Build Your Future with<br>Professional ERP Training</h1>
+
+        <p>
+            Gain practical knowledge in SAP and ERPNext
+            through expert-led training, live ERP practice
+            and career-focused learning programs.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#courses" class="btn">Explore Courses</a>
+            <a href="#contact" class="btn hero-secondary">Enquire Now</a>
+        </div>
+
+        <div class="hero-highlights">
+              <span>✓ Expert Trainers</span>
+              <span>✓ Live ERP Practice</span>
+              <span>✓ Career Support</span>
+              
+        </div>
+             <div class="who-for">
+              <h4>Who it's for</h4>
+               <p>College students, recent graduates, freshers and aspiring ERP professionals.</p>
+        </div>
+        
+             <p class="pb-pill">Learn ERP. Master AI. Build Your Career.</p>
+    </div>
+
+    <div class="hero-visual">
+        <div class="hero-image">
+    <img src="laptop.jpg.jpeg" alt="ERP Learning">
+</div>
+
+        <div class="erp-card">
+            <h3>ERP Learning</h3>
+            <p>Learn. Practice. Grow.</p>
+
+            <div class="erp-feature">📊 Business Management</div>
+            <div class="erp-feature">💻 Live ERP Practice</div>
+            <div class="erp-feature">📈 Career Development</div>
+        </div>
+        
+    </div>
+
+</section>
+
+
+    <!-- About Section -->
+    
+<section id="about">
+    <h2>About ERP Classroom</h2>
+
+    <p class="about-text">
+        ERP Classroom is a professional training institute
+        offering ERP learning programs for students,
+        graduates and working professionals.
+
+        We focus on instructor-led training, practical
+        ERP system experience and career development.
+        Our aim is to help learners understand ERP
+        concepts through guided learning.
+    </p>
+
+    <div class="about-points">
+        <div>
+            <h3>Practical Learning</h3>
+            <p>Learn through hands-on ERP practice.</p>
+        </div>
+
+        <div>
+            <h3>Expert Guidance</h3>
+            <p>Get guidance from experienced trainers.</p>
+        </div>
+
+        <div>
+            <h3>Career Support</h3>
+            <p>Receive career and placement assistance.</p>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Courses Section -->
+    <section id="courses">
+        <h2>Our Training Courses</h2>
+
+        <p>Explore our six professional training programs.</p>
+
+        <div id="course-list"></div>
+    </section>
+
+    <!-- Benefits Section -->
+    
+<section id="benefits">
+
+    <h2>Why Choose ERP Classroom?</h2>
+
+    <p class="benefit-intro">
+        We provide a learning environment focused on
+        practical knowledge and professional development.
+    </p>
+
+    <div class="benefit-list">
+
+        <div class="benefit-card">
+            <h3>Experienced Trainers</h3>
+            <p>Learn with guidance from industry-experienced trainers.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Live ERP Practice</h3>
+            <p>Get practical experience with ERP training systems.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Flexible Learning</h3>
+            <p>Choose classroom or live online training sessions.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Career Support</h3>
+            <p>Receive career guidance and placement assistance.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Study Materials</h3>
+            <p>Access learning materials and recorded sessions.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Affordable Fees</h3>
+            <p>Explore flexible payment and installment options.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="brochure">
+  <h2>Explore Our ERP Courses</h2>
+  <p>Download our course brochure to know more about training programs.</p>
+
+ <a href="./broucher/ERP_Brochure.pdf.pdf" download class="course-btn">
+  Download Course Brochure
+</a>
+</section>
+
+<!--Free Workshop-->
+
+<section id="workshop">
+    <div class="logo">
+    <svg width="48" height="48" aria-hidden="true"><use href="#erp-logo"/></svg>
+    <div>ERP <span>Classroom</span></div>
+</div>
+    <div class="ws-card">
+        <span class="ws-tag">FREE INTRODUCTORY EVENT</span>
+        <h2>ONE-DAY <em>FREE</em> WORKSHOP</h2>
+        <p class="ws-text">See how real businesses run on ERP, use AI to write and debug SQL, and learn what it takes to build an ERP career.</p>
+        <p class="ws-who"><strong>Who it's for:</strong> College students, recent graduates, freshers and aspiring ERP professionals.</p>
+
+        <div class="ws-chips">
+            <span>Sales</span><span>Purchasing</span><span>Inventory</span>
+            <span>Production</span><span>Interview Prep</span><span>Career Paths</span>
+        </div>
+
+        <div class="ws-details">
+            <div><b>Date</b>To be announced</div>
+            <div><b>Time</b>To be announced</div>
+            <div><b>Mode</b>Online / Offline, TBA</div>
+            <div><b>Register</b>Link coming soon</div>
+        </div>
+
+        <h3>Start Your ERP Journey Today!</h3>
+        <p class="ws-reg">Register your interest for the free workshop.</p>
+        <a href="#contact" class="btn">Register Your Interest</a>
+
+        <p class="ws-note">Free introductory learning event. Not an official SAP or vendor certification. Product names belong to their respective owners; no partnership or endorsement is implied.</p>
+    </div>
+</section>
+
+<!-- SESSION DETAILS BANNER -->
+<section class="session-banner">
+     <div class="logo">
+    <svg width="48" height="48" aria-hidden="true"><use href="#erp-logo"/></svg>
+    <div>ERP <span>Classroom</span></div>
+</div>
+
+    <div class="session-content">
+
+        <div class="session-heading">
+            <h1>SESSION DETAILS</h1>
+            <p>From basics to business — in 12 structured sessions</p>
+        </div>
+
+        <div class="session-feature">
+            <div class="session-icon">⚙</div>
+            <p>Understand real-world ERP processes</p>
+        </div>
+
+        <div class="session-feature">
+            <div class="session-icon">▣</div>
+            <p>Get hands-on with SAP Business One &amp; ERPNext</p>
+        </div>
+
+        <div class="session-feature">
+            <div class="session-icon">📈</div>
+            <p>Build in-demand skills for your career</p>
+        </div>
+
+    </div>
+
+    <div class="session-bottom">
+        <a href="#contact" class="session-enroll">Enroll Today! →</a>
+
+        <div class="session-emails">
+            <a href="mailto:sales@erpclassroom.com">✉ sales@erpclassroom.com</a>
+            <a href="mailto:dhairya@erpclassroom.com">✉ dhairya@erpclassroom.com</a>
+        </div>
+    </div>
+
+</section>
+<!--readt to start-->
+<section id="cta">
+    <div class="cta-card">
+        <h2>Ready to Start Your ERP Journey?</h2>
+        <p>Our team will guide you step-by-step, from ERP basics to interview preparation.</p>
+        <a href="#contact" class="btn">Enquire Now</a>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    
+<section id="contact">
+
+    <h2>Get In Touch</h2>
+
+    <p class="contact-intro">
+        Have questions about our ERP training programs?
+        Contact us to know more about our courses.
+    </p>
+
+    <div class="enquiry-form">
+        <h3>Send Us an Enquiry</h3>
+        <p>Fill in your details and our team can assist you.</p>
+
+       <form id="enquiry-form">
+
+    <input type="text" id="student-name" name="name"
+    placeholder="Full Name" required>
+
+    <input type="email" id="student-email" name="email"
+    placeholder="Email Address" required>
+
+    <input type="tel" id="student-phone" name="phone"
+    placeholder="Phone Number" required>
+
+    <select id="student-course" name="course" required>
+        <option value="">Select Interested Course</option>
+        <option>SAP Business One - Functional</option>
+        <option>SAP Business One - Technical</option>
+        <option>SAP S/4HANA (SD, MM, FICO)</option>
+        <option>SAP ABAP</option>
+        <option>ERPNext - Functional</option>
+        <option>ERPNext - Technical</option>
+    </select>
+
+    <textarea id="student-message" name="message"
+    placeholder="Your Message" rows="4"></textarea>
+
+    <button type="submit">Send Enquiry</button>
+
+</form>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <h3>Email Us</h3>
+           <p>
+    sales@erpclassroom.com<br>
+    dhairya@erpclassroom.com
+</p>
+<a href="mailto:sales@erpclassroom.com,dhairya@erpclassroom.com">Send Email</a>
+        </div>
+
+        <div class="contact-card">
+            <h3>Visit Our Website</h3>
+            <p>erpclassroom.com</p>
+            <a href="https://erpclassroom.com" target="_blank">
+                Visit Website
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+    <div class="footer-grid">
+        <div>
+           <div class="logo">
+    <svg width="48" height="48" aria-hidden="true"><use href="#erp-logo"/></svg>
+    <div>ERP <span>Classroom</span></div>
+</div>
+            <p>Practical SAP &amp; ERPNext training with live ERP practice and career support.</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#benefits">Why Us</a>
+            <a href="./broucher/ERP_Brochure.pdf" download>Download Brochure</a>
+        </div>
+        <div>
+            <h4>Contact Us</h4>
+            <a href="mailto:sales@erpclassroom.com">sales@erpclassroom.com</a>
+            <a href="mailto:dhairya@erpclassroom.com">dhairya@erpclassroom.com</a>
+            <a href="https://erpclassroom.com" target="_blank">erpclassroom.com</a>
+            <a href="#contact">Request a Callback</a>
+        </div>
+    </div>
+    <p class="copy">© 2026 ERP Classroom. All Rights Reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
